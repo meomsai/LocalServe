@@ -193,7 +193,6 @@ LocalServe/
 Navigate to the final application directory:
 
 ```bash
-cd Task_8_Advanced_Server
 npm install
 ```
 
@@ -240,7 +239,7 @@ Configure the environment variables:
 PORT=3008
 NODE_ENV=development
 
-MONGO_URI=mongodb://127.0.0.1:27017/localserve_task8
+MONGO_URI=mongodb://127.0.0.1:27017/localserve
 
 REDIS_URL=redis://127.0.0.1:6379
 
@@ -496,12 +495,6 @@ and usage policies.
 
 Production deployment requires HTTPS, authenticated databases,
 Redis security, session revocation and additional testing.
-
-## External API Attribution
-
-Location data is provided by OpenStreetMap contributors.
-
-https://www.openstreetmap.org/copyright
 
 ## Author
 
