@@ -1,0 +1,52 @@
+
+<section class="container section-spacing">
+
+    <div class="page-heading">
+        <h1>Explore Services</h1>
+        <p>Find the right service for your home.</p>
+    </div>
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-8">
+
+            <input type="search"
+                   id="serviceSearch"
+                   class="form-control form-control-lg"
+                   placeholder="Search services..."
+                   aria-label="Search services">
+
+        </div>
+
+        <div class="col-md-4">
+
+            <select id="priceFilter"
+                    class="form-select form-select-lg"
+                    aria-label="Filter by price">
+
+                <option value="all">
+                    All Prices
+                </option>
+
+                <option value="500">
+                    Up to ₹500
+                </option>
+
+                <option value="1000">
+                    Up to ₹1000
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <p id="serviceCount"
+       class="text-secondary"
+       aria-live="polite">
+    </p>
+
+    <div id="serviceGrid" class="row g-4"></div>
+
+</section>

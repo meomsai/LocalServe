@@ -1,0 +1,86 @@
+
+<section class="container section-spacing">
+
+    <div class="page-heading">
+
+        <h1>
+
+            <i class="bi bi-bell"></i>
+
+            Notifications
+
+        </h1>
+
+        <p>
+
+            Stay updated with your service bookings.
+
+        </p>
+
+    </div>
+
+    <div class="content-panel">
+
+        <div class="d-flex flex-wrap
+                    justify-content-between
+                    align-items-center gap-3 mb-4">
+
+            <div>
+
+                <h5 id="unreadCount">
+
+                    0 unread notifications
+
+                </h5>
+
+            </div>
+
+            <div class="d-flex gap-2">
+
+                <button
+
+                    type="button"
+
+                    id="refreshNotifications"
+
+                    class="btn btn-outline-success">
+
+                    <i class="bi bi-arrow-clockwise"></i>
+
+                    Refresh
+
+                </button>
+
+                <button
+
+                    type="button"
+
+                    id="markAllRead"
+
+                    class="btn btn-outline-secondary">
+
+                    Mark all as read
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div
+
+            id="notificationMessage"
+
+            role="status"
+
+            aria-live="polite">
+
+        </div>
+
+        <div id="notificationList">
+
+        </div>
+
+    </div>
+
+</section>

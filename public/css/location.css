@@ -1,0 +1,88 @@
+
+.location-results {
+
+    display: grid;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+    max-height: 320px;
+
+    overflow-y: auto;
+
+}
+
+.location-result {
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    padding: 16px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+
+        background 0.2s,
+
+        border-color 0.2s;
+
+}
+
+.location-result strong {
+
+    display: block;
+
+    font-size: 14px;
+
+    color: #0f172a;
+
+}
+
+.location-result small {
+
+    display: block;
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+}
+
+.location-result:hover {
+
+    background: #f0fdf4;
+
+    border-color: #059669;
+
+}
+
+.location-result:focus-visible {
+
+    outline: 3px solid #059669;
+
+    outline-offset: 2px;
+
+}
+
+#locationMessage {
+
+    white-space: pre-line;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .location-result {
+
+        transition: none;
+
+    }
+
+}

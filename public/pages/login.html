@@ -1,0 +1,106 @@
+
+<section class="container section-spacing">
+
+    <div class="content-panel registration-panel">
+
+        <div class="text-center mb-4">
+
+            <i class="bi bi-person-circle text-success fs-1"></i>
+
+            <h1>Welcome Back</h1>
+
+            <p class="text-secondary">
+                Sign in to manage your service bookings.
+            </p>
+
+        </div>
+
+        <!-- Login Error Message -->
+
+        <div id="loginErrors" role="alert"></div>
+
+        <!-- Login Form -->
+
+        <form id="loginForm">
+
+            <div class="mb-3">
+
+                <label for="loginEmail" class="form-label">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    name="email"
+                    id="loginEmail"
+                    class="form-control"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="loginPassword" class="form-label">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    name="password"
+                    id="loginPassword"
+                    class="form-control"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn btn-success w-100"
+            >
+                Sign In
+            </button>
+
+        </form>
+
+        <!-- Google OAuth -->
+
+        <div class="text-center my-4">
+
+            <span class="text-secondary">
+                OR
+            </span>
+
+        </div>
+
+        <a
+            href="/api/oauth/google"
+            class="btn btn-outline-dark w-100"
+        >
+
+            <i class="bi bi-google me-2"></i>
+
+            Continue with Google
+
+        </a>
+
+        <!-- Registration Link -->
+
+        <p class="text-center mt-4">
+
+            Don't have an account?
+
+            <a href="#registration">
+                Create Account
+            </a>
+
+        </p>
+
+    </div>
+
+</section>

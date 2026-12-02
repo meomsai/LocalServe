@@ -1,0 +1,348 @@
+
+<section class="container section-spacing">
+
+    <div class="d-flex justify-content-between
+                align-items-center flex-wrap gap-3 mb-4">
+
+        <div>
+
+            <h1>Booking Management</h1>
+
+            <p class="text-secondary">
+                Create, view, update and delete bookings.
+            </p>
+
+        </div>
+
+        <a href="#booking" class="btn btn-success">
+
+            <i class="bi bi-plus-lg"></i>
+
+            New Booking
+
+        </a>
+
+    </div>
+
+    <div id="dashboardMessage" role="alert"></div>
+
+    <!-- Dashboard statistics -->
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-4">
+
+            <div class="stat-card">
+
+                <p>Total Bookings</p>
+
+                <h2 id="bookingCount">0</h2>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="stat-card">
+
+                <p>Completed</p>
+
+                <h2 id="completedCount">0</h2>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="stat-card">
+
+                <p>Booking Value</p>
+
+                <h2 id="bookingRevenue">₹0</h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Search and filter -->
+
+    <div class="content-panel mb-4">
+
+        <div class="row g-3">
+
+            <div class="col-md-8">
+
+                <input type="search"
+                       id="bookingSearch"
+                       class="form-control"
+                       placeholder="Search bookings..."
+                       aria-label="Search bookings">
+
+            </div>
+
+            <div class="col-md-4">
+
+                <select id="statusFilter"
+                        class="form-select"
+                        aria-label="Booking status filter">
+
+                    <option value="all">All Statuses</option>
+
+                    <option>Received</option>
+
+                    <option>Scheduled</option>
+
+                    <option>Completed</option>
+
+                    <option>Cancelled</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Booking table -->
+
+    <div class="content-panel">
+
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Customer</th>
+
+                        <th>Service</th>
+
+                        <th>Date</th>
+
+                        <th>Amount</th>
+
+                        <th>Status</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="bookingTable"></tbody>
+
+            </table>
+
+        </div>
+
+        <p id="emptyBookings"
+           class="text-center text-secondary"
+           hidden>
+
+            No matching bookings found.
+
+        </p>
+
+    </div>
+
+    <!-- View booking details -->
+
+    <dialog id="viewDialog" class="booking-dialog">
+
+        <h2>Booking Details</h2>
+
+        <div id="viewDetails"></div>
+
+        <button id="closeView"
+                class="btn btn-secondary mt-3">
+
+            Close
+
+        </button>
+
+    </dialog>
+
+    <!-- Edit booking -->
+
+    <dialog id="editDialog" class="booking-dialog">
+
+        <h2>Edit Booking</h2>
+
+        <div id="editErrors" role="alert"></div>
+
+        <form id="editForm" class="row g-3">
+
+            <div class="col-md-6">
+
+                <label class="form-label" for="editName">
+                    Customer Name
+                </label>
+
+                <input id="editName"
+                       name="name"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <label for="editMobile" class="form-label">
+                    Mobile
+                </label>
+
+                <input id="editMobile"
+                       name="mobile"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="col-12">
+
+                <label for="editEmail" class="form-label">
+                    Email
+                </label>
+
+                <input type="email"
+                       id="editEmail"
+                       name="email"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <label for="editService" class="form-label">
+                    Service
+                </label>
+
+                <select id="editService"
+                        name="service"
+                        class="form-select"
+                        required>
+                </select>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <label for="editQuantity" class="form-label">
+                    Quantity
+                </label>
+
+                <input type="number"
+                       id="editQuantity"
+                       name="quantity"
+                       min="1"
+                       max="10"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <label for="editDate" class="form-label">
+                    Date
+                </label>
+
+                <input type="date"
+                       id="editDate"
+                       name="date"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <label for="editPriority" class="form-label">
+                    Priority
+                </label>
+
+                <select id="editPriority"
+                        name="priority"
+                        class="form-select">
+
+                    <option value="standard">
+                        Standard
+                    </option>
+
+                    <option value="urgent">
+                        Urgent
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="col-12">
+
+                <label for="editAddress" class="form-label">
+                    Address
+                </label>
+
+                <textarea id="editAddress"
+                          name="address"
+                          class="form-control"
+                          required></textarea>
+
+            </div>
+
+            <div class="col-12">
+
+                <label for="editStatus" class="form-label">
+                    Booking Status
+                </label>
+
+                <select id="editStatus"
+                        name="status"
+                        class="form-select">
+
+                    <option>Received</option>
+
+                    <option>Scheduled</option>
+
+                    <option>Completed</option>
+
+                    <option>Cancelled</option>
+
+                </select>
+
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+
+                <button type="submit"
+                        class="btn btn-success">
+
+                    Save Changes
+
+                </button>
+
+                <button type="button"
+                        id="cancelEdit"
+                        class="btn btn-secondary">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+</section>

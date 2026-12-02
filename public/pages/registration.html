@@ -1,0 +1,125 @@
+
+<section class="container section-spacing">
+
+    <div class="content-panel registration-panel">
+
+        <h1>Registration Demo</h1>
+
+        <p class="text-secondary">
+            Practice advanced form validation.
+            Use dummy credentials only.
+        </p>
+
+        <div id="registrationErrors" role="alert"></div>
+
+        <form id="registrationForm" novalidate>
+
+            <div class="mb-3">
+
+                <label for="regName" class="form-label">
+                    Full Name
+                </label>
+
+                <input type="text"
+                       id="regName"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="regEmail" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email"
+                       id="regEmail"
+                       class="form-control"
+                       required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="password" class="form-label">
+                    Password
+                </label>
+
+                <input type="password"
+                       id="password"
+                       class="form-control"
+                       autocomplete="new-password"
+                       required>
+
+            </div>
+
+            <div class="progress mb-2"
+                 style="height: 8px;">
+
+                <div id="strengthBar"
+                     class="progress-bar"
+                     style="width: 0%;">
+                </div>
+
+            </div>
+
+            <p id="strengthText" aria-live="polite">
+                Enter a password
+            </p>
+
+            <ul id="passwordRules">
+
+                <li id="ruleLength">
+                    Minimum 8 characters
+                </li>
+
+                <li id="ruleUppercase">
+                    One uppercase letter
+                </li>
+
+                <li id="ruleLowercase">
+                    One lowercase letter
+                </li>
+
+                <li id="ruleNumber">
+                    One number
+                </li>
+
+                <li id="ruleSpecial">
+                    One special character
+                </li>
+
+            </ul>
+
+            <div class="mb-3">
+
+                <label for="confirmPassword"
+                       class="form-label">
+
+                    Confirm Password
+
+                </label>
+
+                <input type="password"
+                       id="confirmPassword"
+                       class="form-control"
+                       autocomplete="new-password"
+                       required>
+
+            </div>
+
+            <p id="matchMessage" aria-live="polite"></p>
+
+            <button type="submit"
+                    class="btn btn-success w-100">
+
+                Validate Registration
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>

@@ -1,0 +1,68 @@
+
+/* Tablet devices */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-visual {
+        padding: 30px;
+    }
+
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .navbar-nav {
+        gap: 10px;
+    }
+
+}
+
+/* Mobile devices */
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding: 45px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section .btn {
+        display: block;
+        width: 100%;
+        margin: 12px 0 !important;
+    }
+
+    .hero-visual {
+        display: none;
+    }
+
+    .section-spacing {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .content-panel {
+        padding: 18px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .site-footer {
+        text-align: center;
+    }
+
+    .page-heading h1 {
+        font-size: 28px;
+    }
+
+}
